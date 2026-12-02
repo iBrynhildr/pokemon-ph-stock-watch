@@ -2663,6 +2663,22 @@
       "title": "MEDIA ALERT: New Pokémon Trading Card Game: Mega Evolution—Delta Reign Expansion Brings Mega Rayquaza ex Back to Battle",
       "url": "https://pokemon.gamespress.com/MEDIA-ALERT-New-Pokemon-Trading-Card-Game-Mega-EvolutionDelta-Reign-Ex"
     },
+    "pokemon_global_news_archive|https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026#pokemon-tcg-30th-celebration-ex-tin": {
+      "first_seen": "2026-12-02T09:01:42+00:00",
+      "published": "December 1, 2026",
+      "release_date": "December 4, 2026",
+      "store": "Official Pokémon.com TCG news and product articles",
+      "title": "Pokémon TCG: 30th Celebration ex Tin",
+      "url": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026#pokemon-tcg-30th-celebration-ex-tin"
+    },
+    "pokemon_global_news_archive|https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026#pokemon-tcg-mega-greninja-ex-league-battle-deck": {
+      "first_seen": "2026-12-02T09:01:42+00:00",
+      "published": "December 1, 2026",
+      "release_date": "December 11, 2026",
+      "store": "Official Pokémon.com TCG news and product articles",
+      "title": "Pokémon TCG: Mega Greninja ex League Battle Deck",
+      "url": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026#pokemon-tcg-mega-greninja-ex-league-battle-deck"
+    },
     "pokemon_global_news_archive|https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-in-november-2026#pokemon-tcg-30th-celebration-ditto-premium-collection": {
       "first_seen": "2026-11-02T20:19:53+00:00",
       "published": "November 2, 2026",
@@ -2846,6 +2862,34 @@
     "total_restock_signals": 2
   },
   "official_release_article_cache": {
+    "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026": [
+      {
+        "alert_on_first_scan": "true",
+        "feed": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026",
+        "official_product_news": "true",
+        "official_source_type": "global_release_article",
+        "published": "December 1, 2026",
+        "release_date": "December 4, 2026",
+        "store": "Official Pokémon.com TCG news and product articles",
+        "store_key": "pokemon_global_news_archive",
+        "summary": "Official product article lists availability: December 4, 2026. Available December 4, 2026 Celebrate 30 years of Pokémon with a powerful Pokémon ex! With this tin, you can choose a foil promo card featuring the whimsical Sylveon ex or the clever Greninja ex, each showing off an attack that can change the course of a game in an instant! You also get a handful of booster packs from the special 30th Celebration expansion to keep the fun going around the clock.",
+        "title": "Pokémon TCG: 30th Celebration ex Tin",
+        "url": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026#pokemon-tcg-30th-celebration-ex-tin"
+      },
+      {
+        "alert_on_first_scan": "true",
+        "feed": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026",
+        "official_product_news": "true",
+        "official_source_type": "global_release_article",
+        "published": "December 1, 2026",
+        "release_date": "December 11, 2026",
+        "store": "Official Pokémon.com TCG news and product articles",
+        "store_key": "pokemon_global_news_archive",
+        "summary": "Official product article lists availability: December 11, 2026. Available December 11, 2026 Take Mega Greninja ex for a spin with this ready-to-play 60-card deck that provides great combos and strategic options. In addition to the cards, this set includes useful accessories like six damage-counter dice, a coin-flip die, two coin condition markers, and a deck box to keep your cards safe. You’ll also get a strategy sheet with tips for using the deck to its full potential. Look for these Pokémon TCG products at Pokémon Center and where other Pokémon TCG products are sold as they release! Tags Pokémon Trading Card Game 30th Celebration Pokémon TCG Product Showcase News",
+        "title": "Pokémon TCG: Mega Greninja ex League Battle Deck",
+        "url": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026#pokemon-tcg-mega-greninja-ex-league-battle-deck"
+      }
+    ],
     "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-in-november-2026": [
       {
         "alert_on_first_scan": "true",
@@ -10261,11 +10305,11 @@
       "product_type": "Booster Pack",
       "purchase_channel": "PURCHASE CHANNEL NOT CONFIRMED",
       "set_name": "Mega Evolution—Chaos Rising",
-      "signal_text": "Pokemon Mega Evolution Chaos Rising Sleeved Booster Pack Pokemon Mega Evolution Chaos Rising Sleeved Booster Pack ",
+      "signal_text": "Choose options Pokemon Mega Evolution Chaos Rising Sleeved Booster Pack Regular price ₱400 Unit price / per Choose options ",
       "source": "Pokémon TCG sealed products",
       "store": "Green Gate Hobbies",
       "store_key": "green_gate_hobbies",
-      "title": "Pokemon Mega Evolution Chaos Rising Sleeved Booster Pack",
+      "title": "Choose options",
       "url": "https://shop.greengatehobbies.com/products/pokemon-mega-evolution-chaos-rising-sleeved-booster-pack"
     },
     "green_gate_hobbies|pokemon-phantasmal-flames": {
@@ -10459,11 +10503,11 @@
       "product_type": "Booster Pack",
       "purchase_channel": "PURCHASE CHANNEL NOT CONFIRMED",
       "set_name": "Mega Evolution—Chaos Rising",
-      "signal_text": "Pokémon TCG: Mega Evolution - Chaos Rising [ME04] Booster Pack Pokémon TCG: Mega Evolution - Chaos Rising [ME04] Booster Pack ",
+      "signal_text": "Choose options Pokémon TCG: Mega Evolution - Chaos Rising [ME04] Booster Pack Regular price ₱400 Unit price / per Choose options ",
       "source": "Pokémon TCG sealed products",
       "store": "Green Gate Hobbies",
       "store_key": "green_gate_hobbies",
-      "title": "Pokémon TCG: Mega Evolution - Chaos Rising [ME04] Booster Pack",
+      "title": "Choose options",
       "url": "https://shop.greengatehobbies.com/products/pokemon-tcg-mega-evolution-chaos-rising-me04-booster-pack"
     },
     "green_gate_hobbies|pokemon-tcg-mega-evolution-me02-5-ascended-heroes-premium-poster-collection-mega-gardevoir-mega-lucario-case-6x-units": {
@@ -10521,15 +10565,15 @@
       "lifecycle_note": "The public page does not expose enough information to confirm stock status.",
       "lifecycle_status": "UNKNOWN / NOT EXPOSED",
       "preorder": false,
-      "price": "350.00",
+      "price": "400.00",
       "product_type": "Booster Pack",
       "purchase_channel": "PURCHASE CHANNEL NOT CONFIRMED",
       "set_name": "Mega Evolution—Pitch Black",
-      "signal_text": "Pokemon TCG Mega Evolution Pitch Black (ME05) - Booster Pack Pokemon TCG Mega Evolution Pitch Black (ME05) - Booster Pack ",
+      "signal_text": "Choose options Pokemon TCG Mega Evolution Pitch Black (ME05) - Booster Pack Regular price ₱400 Unit price / per Choose options ",
       "source": "Pokémon TCG sealed products",
       "store": "Green Gate Hobbies",
       "store_key": "green_gate_hobbies",
-      "title": "Pokemon TCG Mega Evolution Pitch Black (ME05) - Booster Pack",
+      "title": "Choose options",
       "url": "https://shop.greengatehobbies.com/products/pokemon-tcg-mega-evolution-pitch-black-me05-booster-pack"
     },
     "green_gate_hobbies|pokemon-tcg-perfect-order-me03-booster-box-1": {
@@ -10943,7 +10987,7 @@
       "product_type": "Booster Display / Booster Box",
       "purchase_channel": "ONLINE ORDERABLE + PHYSICAL/IN-STORE SIGNAL",
       "set_name": "Mega Evolution—Pitch Black",
-      "signal_text": "ME-05 Pitch Black Sleeved Booster Pack The Pokemon Company Price PHP 350 JPSTR PH Your TCG Products & Hobby Store Authentic cards, accessories and hobby products with live pre-order availability and transparent pricing Live drops Fresh pre-order slots, clear payments, and quick checkout. Announcements View on Facebook → On Hand Items One Piece Card Game (Japanese) Booster Box [OP-17] Bandai Price PHP 6,000 CASE (12 Boxes) - One Piece Card Game (Japanese) Booster Box [OP-17] Bandai Price PHP 70,000 One Piece Card Game (Japanese) Booster Box [OP-15] Bandai Price PHP 5,000 ME-05 Pitch Black Sleeved Booster Pack The Pokemon Company Price PHP 350 Welcome to Night City Retail Booster Display WeirdCo Price PHP 8,000 View More Pre-order Listings Closed Bandai Closed Pre-Order Gundam Card Game (Japanese) Booster Pack [GD08] Gundam Down Payment PHP 1,110 Pre-order Closes Nov 27, 2026 Expired + Bushiroad Open Pre-Order Weiss Schwarz (English Edition) Booster Pack Beyblade X [WSE-BBX-WX05-BP] Cyberpunk Down Payment PHP 810 Pre-order Closes Dec 15, 2026 Time Left 13 Days 22 Hours Pre-order Now + Bushiroad Open Pre-Order Weiss Schwarz (English Edition) Trial Deck Beyblade X [WSE-BBX-WX05-TD] TEST Down Payment PHP 390 Pre-order Closes Dec 15, 2026 Time Left 13 Days 22 Hours Pre-order Now + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Collector Boosters Magic Down Payment PHP 4,950 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Booster Box Magic Down Payment PHP 2,550 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Secret Lair Bundle Magic Down Payment PHP 1,800 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Premium Commander Deck ",
+      "signal_text": "ME-05 Pitch Black Sleeved Booster Pack The Pokemon Company Price PHP 350 JPSTR PH Your TCG Products & Hobby Store Authentic cards, accessories and hobby products with live pre-order availability and transparent pricing Live drops Fresh pre-order slots, clear payments, and quick checkout. Announcements View on Facebook → On Hand Items One Piece Card Game (Japanese) Booster Box [OP-17] Bandai Price PHP 6,000 CASE (12 Boxes) - One Piece Card Game (Japanese) Booster Box [OP-17] Bandai Price PHP 70,000 One Piece Card Game (Japanese) Booster Box [OP-15] Bandai Price PHP 5,000 ME-05 Pitch Black Sleeved Booster Pack The Pokemon Company Price PHP 350 Welcome to Night City Retail Booster Display WeirdCo Price PHP 8,000 View More Pre-order Listings Closed Bandai Closed Pre-Order Gundam Card Game (Japanese) Booster Pack [GD08] Gundam Down Payment PHP 1,110 Pre-order Closes Nov 27, 2026 Expired + Bushiroad Open Pre-Order Weiss Schwarz (English Edition) Booster Pack Beyblade X [WSE-BBX-WX05-BP] Cyberpunk Down Payment PHP 810 Pre-order Closes Dec 15, 2026 Time Left 13 Days 00 Hours Pre-order Now + Bushiroad Open Pre-Order Weiss Schwarz (English Edition) Trial Deck Beyblade X [WSE-BBX-WX05-TD] TEST Down Payment PHP 390 Pre-order Closes Dec 15, 2026 Time Left 13 Days 00 Hours Pre-order Now + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Collector Boosters Magic Down Payment PHP 4,950 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Booster Box Magic Down Payment PHP 2,550 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Secret Lair Bundle Magic Down Payment PHP 1,800 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Premium Commander Deck ",
       "source": "On-hand product listings JavaScript-rendered fallback",
       "store": "JPSTR PH",
       "store_key": "jpstr",
@@ -11202,7 +11246,7 @@
       "product_type": "Booster Display / Booster Box",
       "purchase_channel": "ONLINE ORDERABLE + PHYSICAL/IN-STORE SIGNAL",
       "set_name": "Mega Evolution—Pitch Black",
-      "signal_text": "Welcome to Night City Retail Booster Display WeirdCo Price PHP 8,000 JPSTR PH Your TCG Products & Hobby Store Authentic cards, accessories and hobby products with live pre-order availability and transparent pricing Live drops Fresh pre-order slots, clear payments, and quick checkout. Announcements View on Facebook → On Hand Items One Piece Card Game (Japanese) Booster Box [OP-17] Bandai Price PHP 6,000 CASE (12 Boxes) - One Piece Card Game (Japanese) Booster Box [OP-17] Bandai Price PHP 70,000 One Piece Card Game (Japanese) Booster Box [OP-15] Bandai Price PHP 5,000 ME-05 Pitch Black Sleeved Booster Pack The Pokemon Company Price PHP 350 Welcome to Night City Retail Booster Display WeirdCo Price PHP 8,000 View More Pre-order Listings Closed Bandai Closed Pre-Order Gundam Card Game (Japanese) Booster Pack [GD08] Gundam Down Payment PHP 1,110 Pre-order Closes Nov 27, 2026 Expired + Bushiroad Open Pre-Order Weiss Schwarz (English Edition) Booster Pack Beyblade X [WSE-BBX-WX05-BP] Cyberpunk Down Payment PHP 810 Pre-order Closes Dec 15, 2026 Time Left 13 Days 22 Hours Pre-order Now + Bushiroad Open Pre-Order Weiss Schwarz (English Edition) Trial Deck Beyblade X [WSE-BBX-WX05-TD] TEST Down Payment PHP 390 Pre-order Closes Dec 15, 2026 Time Left 13 Days 22 Hours Pre-order Now + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Collector Boosters Magic Down Payment PHP 4,950 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Booster Box Magic Down Payment PHP 2,550 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Secret Lair Bundle Magic Down Payment PHP 1,800 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Premium Commander Deck Disp",
+      "signal_text": "Welcome to Night City Retail Booster Display WeirdCo Price PHP 8,000 JPSTR PH Your TCG Products & Hobby Store Authentic cards, accessories and hobby products with live pre-order availability and transparent pricing Live drops Fresh pre-order slots, clear payments, and quick checkout. Announcements View on Facebook → On Hand Items One Piece Card Game (Japanese) Booster Box [OP-17] Bandai Price PHP 6,000 CASE (12 Boxes) - One Piece Card Game (Japanese) Booster Box [OP-17] Bandai Price PHP 70,000 One Piece Card Game (Japanese) Booster Box [OP-15] Bandai Price PHP 5,000 ME-05 Pitch Black Sleeved Booster Pack The Pokemon Company Price PHP 350 Welcome to Night City Retail Booster Display WeirdCo Price PHP 8,000 View More Pre-order Listings Closed Bandai Closed Pre-Order Gundam Card Game (Japanese) Booster Pack [GD08] Gundam Down Payment PHP 1,110 Pre-order Closes Nov 27, 2026 Expired + Bushiroad Open Pre-Order Weiss Schwarz (English Edition) Booster Pack Beyblade X [WSE-BBX-WX05-BP] Cyberpunk Down Payment PHP 810 Pre-order Closes Dec 15, 2026 Time Left 13 Days 00 Hours Pre-order Now + Bushiroad Open Pre-Order Weiss Schwarz (English Edition) Trial Deck Beyblade X [WSE-BBX-WX05-TD] TEST Down Payment PHP 390 Pre-order Closes Dec 15, 2026 Time Left 13 Days 00 Hours Pre-order Now + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Collector Boosters Magic Down Payment PHP 4,950 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Booster Box Magic Down Payment PHP 2,550 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Secret Lair Bundle Magic Down Payment PHP 1,800 Pre-order Closes Nov 23, 2026 Expired + Closed Wizards of the Coast Closed Pre-Order Magic: NAU Premium Commander Deck Disp",
       "source": "On-hand product listings JavaScript-rendered fallback",
       "store": "JPSTR PH",
       "store_key": "jpstr",
@@ -11499,7 +11543,7 @@
   "source_report_sent": true,
   "source_report_version": 5,
   "store_health": {
-    "arken": false,
+    "arken": true,
     "datablitz": true,
     "gameline": true,
     "green_gate_hobbies": true,
