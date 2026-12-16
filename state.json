@@ -2857,7 +2857,7 @@
   "metrics": {
     "total_explicit_in_transit_signals": 0,
     "total_explicit_retailer_arrival_signals": 0,
-    "total_new_orderable_listings": 31,
+    "total_new_orderable_listings": 32,
     "total_preorder_signals": 40,
     "total_restock_signals": 3
   },
@@ -11758,6 +11758,28 @@
       "title": "Funism Pokemon Flocking Series Collection",
       "url": "https://www.toykingdom.com.ph/products/funism-pokemon-flocking-series-collection"
     },
+    "toy_kingdom|pokemon-mega-evolution-delta-reign-tcg-collection": {
+      "arrival_date": null,
+      "available": true,
+      "first_seen": "2026-12-16T07:27:45+00:00",
+      "handle": "pokemon-mega-evolution-delta-reign-tcg-collection",
+      "incoming_signal": "NONE",
+      "jpstr_status": null,
+      "lifecycle_color": 9807270,
+      "lifecycle_note": "The public page does not expose enough information to confirm stock status.",
+      "lifecycle_status": "UNKNOWN / NOT EXPOSED",
+      "preorder": false,
+      "price": "1356.00",
+      "product_type": "TCG product (format unclear)",
+      "purchase_channel": "PURCHASE CHANNEL NOT CONFIRMED",
+      "set_name": "Mega Evolution—Delta Reign",
+      "signal_text": "Pokemon Mega Evolution Delta Reign TCG Collection Pokemon Mega Evolution Delta Reign TCG Collection Sale price From P1,356 ",
+      "source": "Public Pokémon TCG search",
+      "store": "Toy Kingdom",
+      "store_key": "toy_kingdom",
+      "title": "Pokemon Mega Evolution Delta Reign TCG Collection",
+      "url": "https://www.toykingdom.com.ph/products/pokemon-mega-evolution-delta-reign-tcg-collection"
+    },
     "toy_kingdom|pokemon-tcg-30th-celebration-booster-bundle": {
       "arrival_date": null,
       "available": true,
@@ -11851,7 +11873,7 @@
   "source_report_sent": true,
   "source_report_version": 5,
   "store_health": {
-    "arken": true,
+    "arken": false,
     "datablitz": true,
     "gameline": true,
     "green_gate_hobbies": true,
