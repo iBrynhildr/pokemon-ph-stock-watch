@@ -11873,7 +11873,7 @@
   "source_report_sent": true,
   "source_report_version": 5,
   "store_health": {
-    "arken": true,
+    "arken": false,
     "datablitz": true,
     "gameline": true,
     "green_gate_hobbies": true,
