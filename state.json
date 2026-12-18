@@ -10482,7 +10482,7 @@
       "purchase_channel": "PURCHASE CHANNEL NOT CONFIRMED",
       "set_name": "Mega Evolution—Pitch Black",
       "signal_text": "Pokémon TCG: Deck Crafter's Collection (2026) Build stronger decks and prepare for your next battle with the Pokémon TCG – Deck Crafter's Collection (2026) ! This special collection features 40 essential cards, including a foil Meowth ex , alongside useful Trainer cards that can help you build a new 60-card deck or upgrade your existing strategies. Designed for both new and experienced players, this collection brings together tournament-ready Supporter, Item, and Pokémon Tool cards that can be combined with cards from your own collection. What's Included: 1 Foil Meowth ex Card 39 Tournament-Ready Trainer Cards 1 Deck Crafter's Guide 9 Labeled Card Dividers 1 Pokémon TCG Booster Pack (Pitch Black) 1 Pokémon TCG Live Code Card Included Trainer Cards: Boss's Orders – 4 cards Lillie's Determination – 4 cards Dawn – 2 cards Hilda – 2 cards Judge – 2 cards Team Rocket's Petrel – 1 card Poké Pad – 4 cards Ultra Ball – 4 cards Energy Retrieval – 2 cards Energy Search – 2 cards Mega Signal – 2 cards Pokégear 3.0 – 2 cards Rare Candy – 2 cards Special Red Card – 2 cards Switch – 2 cards Air Balloon – 2 cards Product Highlights: Official Pokémon Trading Card Game product Includes 40 useful cards for deck building Features a foil Meowth ex card Contains essential Trainer cards for various strategies Includes a booster pack for additional cards Comes with a deck-building guide and storage dividers English Edition Release Date: October 23, 2026 Whether you're building your first competitive deck or looking to upgrade your current lineup, the Deck Crafter's Collection is a useful addition to any Pokémon TCG player's collection! Note: The 40 included cards have fixed contents. The additional booster pack contains randomly assorted cards. ",
-      "source": "Store search suggestions (pokemon tcg)",
+      "source": "Store search suggestions (latest pokemon tcg set)",
       "store": "Green Gate Hobbies",
       "store_key": "green_gate_hobbies",
       "title": "Pokémon TCG: Deck Crafter's Collection (2026)",
@@ -11873,7 +11873,7 @@
   "source_report_sent": true,
   "source_report_version": 5,
   "store_health": {
-    "arken": true,
+    "arken": false,
     "datablitz": true,
     "gameline": true,
     "green_gate_hobbies": true,
