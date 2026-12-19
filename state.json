@@ -11576,7 +11576,7 @@
       "product_type": "Elite Trainer Box (ETB)",
       "purchase_channel": "ONLINE PRODUCT-PAGE ORDERABILITY",
       "set_name": "30th Celebration",
-      "signal_text": "The Pokemon Company Open Pokemon TCG [30th Celebration] Elite Trainer Box Pokemon Price PHP 4,800 Pre-order Closes Dec 25, 2026 3 preview images The Pokemon Company Open Pokemon TCG [30th Celebration] Elite Trainer Box Pokemon Price PHP 4,800 Pre-order Closes Dec 25, 2026 3 preview images Time Left 06 Days 18 Hours Buy Now + ",
+      "signal_text": "The Pokemon Company Open Pokemon TCG [30th Celebration] Elite Trainer Box Pokemon Price PHP 4,800 Pre-order Closes Dec 25, 2026 3 preview images The Pokemon Company Open Pokemon TCG [30th Celebration] Elite Trainer Box Pokemon Price PHP 4,800 Pre-order Closes Dec 25, 2026 3 preview images Time Left 06 Days 15 Hours Buy Now + ",
       "source": "On-hand product listings JavaScript-rendered fallback",
       "store": "JPSTR PH",
       "store_key": "jpstr",
@@ -11895,7 +11895,7 @@
   "source_report_sent": true,
   "source_report_version": 5,
   "store_health": {
-    "arken": true,
+    "arken": false,
     "datablitz": true,
     "gameline": true,
     "green_gate_hobbies": true,
