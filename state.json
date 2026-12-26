@@ -11062,7 +11062,7 @@
     },
     "green_gate_hobbies|s-ptcg-fp26-first-partner-illustration-collection-series-2-en": {
       "arrival_date": null,
-      "available": true,
+      "available": false,
       "first_seen": "2026-10-23T03:56:07+00:00",
       "handle": "s-ptcg-fp26-first-partner-illustration-collection-series-2-en",
       "incoming_signal": "NONE",
@@ -11071,7 +11071,7 @@
       "lifecycle_note": "The public page does not expose enough information to confirm stock status.",
       "lifecycle_status": "UNKNOWN / NOT EXPOSED",
       "preorder": false,
-      "price": "4500.00",
+      "price": "1650.00",
       "product_type": "Card Set / Illustration Collection",
       "purchase_channel": "PURCHASE CHANNEL NOT CONFIRMED",
       "set_name": "First Partner Illustration Collection—Series 2",
