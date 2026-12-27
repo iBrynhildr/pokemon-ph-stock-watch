@@ -3078,7 +3078,7 @@
     ]
   },
   "official_source_health": {
-    "pokemon_asia_news": true,
+    "pokemon_asia_news": false,
     "pokemon_global_30th_celebration_announcement": true,
     "pokemon_global_30th_celebration_product_showcase": true,
     "pokemon_global_delta_reign_announcement": true,
